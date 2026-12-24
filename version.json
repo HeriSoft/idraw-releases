@@ -1,0 +1,21 @@
+{
+  "version": "0.27.0",
+  "date": "2026-12-25",
+  "notes": [
+    "Dùng thử miễn phí 3 ngày, sau đó cần key PRO (mua một lần, dùng vĩnh viễn trên 1 máy). Hết hạn vẫn mở và xuất được tranh cũ. Nhập key ở Trợ giúp > Bản quyền.",
+    "Tự tải bản mới từ GitHub, kiểm tra chữ ký số trước khi cài. Cài ở Trợ giúp > Kiểm tra cập nhật; tranh chưa lưu vẫn được hỏi trước khi đóng.",
+    "App không mở nếu tệp chương trình đã bị sửa.",
+    "Có gì mới: tự mở một lần sau mỗi lần cập nhật, xem lại bất cứ lúc nào ở Trợ giúp > Có gì mới."
+  ],
+  "setup": {
+    "url": "https://github.com/HeriSoft/idraw-releases/releases/download/v0.27.0/iDraw-Setup-0.27.0.exe",
+    "sha256": "faa7490320da627c6d7f7b0e453e88d3861742e9442e4a635060be725122efc6",
+    "size": 195572554
+  },
+  "portable": {
+    "url": "https://github.com/HeriSoft/idraw-releases/releases/download/v0.27.0/iDraw-0.27.0-portable.exe",
+    "sha256": "da951dff53952e465f066ef5628c1a789aeb75d2c5363dbb8a22b89011377445",
+    "size": 183624418
+  },
+  "sig": "R5uPYJLwdeP0ibjUOIHIsgRnKxcA-XZsDjfTuDNXMK_mo5y_WFS2H0l9oPIPideNrpmKW63GiaRF7o07iMIQAA"
+}
