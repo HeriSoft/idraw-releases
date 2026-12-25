@@ -1,21 +1,22 @@
 {
-  "version": "0.27.0",
+  "version": "0.28.0",
   "date": "2026-12-25",
   "notes": [
-    "Dùng thử miễn phí 3 ngày, sau đó cần key PRO (mua một lần, dùng vĩnh viễn trên 1 máy). Hết hạn vẫn mở và xuất được tranh cũ. Nhập key ở Trợ giúp > Bản quyền.",
-    "Tự tải bản mới từ GitHub, kiểm tra chữ ký số trước khi cài. Cài ở Trợ giúp > Kiểm tra cập nhật; tranh chưa lưu vẫn được hỏi trước khi đóng.",
-    "App không mở nếu tệp chương trình đã bị sửa.",
-    "Có gì mới: tự mở một lần sau mỗi lần cập nhật, xem lại bất cứ lúc nào ở Trợ giúp > Có gì mới."
+    "Quản lý trang (menu Trang, Shift+P): danh sách trang đôi đặt cạnh vùng vẽ hoặc phủ cả vùng vẽ. Chọn nhiều trang để kéo đổi chỗ, nhân bản, xoá, xuất ảnh; hoàn tác được việc đổi chỗ và xoá trang.",
+    "Chỉnh khung truyện bằng công cụ Đối tượng (O): kéo góc, kéo cạnh và khung bên cạnh đi theo; tam giác vàng để nới cạnh; gộp khung, chia đều, đều khe, 12 mẫu chia khung.",
+    "Hiệu ứng nhanh (Bộ lọc > Hiệu ứng nhanh, Ctrl+Shift+F): 20 hiệu ứng và 16 tông màu, chọn bằng ảnh nhỏ của chính bức tranh.",
+    "Trợ giúp đánh bóng (Bộ lọc > Trợ giúp đánh bóng): kéo nguồn sáng, app gợi ý bóng và vệt sáng trên layer riêng để sửa tiếp.",
+    "Figure 3D có thêm mẫu Anime nữ và Anime nam. Giơ tay thì vai nâng theo, nách có lõm, đường kẻ hướng dẫn ôm sát thân."
   ],
   "setup": {
-    "url": "https://github.com/HeriSoft/idraw-releases/releases/download/v0.27.0/iDraw-Setup-0.27.0.exe",
-    "sha256": "faa7490320da627c6d7f7b0e453e88d3861742e9442e4a635060be725122efc6",
-    "size": 195572554
+    "url": "https://github.com/HeriSoft/idraw-releases/releases/download/v0.28.0/iDraw-Setup-0.28.0.exe",
+    "sha256": "17b19f7e8106eb2b93376c808c33034aae81ac3bcf5d42408d61f722c4d4f9ce",
+    "size": 196934031
   },
   "portable": {
-    "url": "https://github.com/HeriSoft/idraw-releases/releases/download/v0.27.0/iDraw-0.27.0-portable.exe",
-    "sha256": "da951dff53952e465f066ef5628c1a789aeb75d2c5363dbb8a22b89011377445",
-    "size": 183624418
+    "url": "https://github.com/HeriSoft/idraw-releases/releases/download/v0.28.0/iDraw-0.28.0-portable.exe",
+    "sha256": "74fb01fb6b06b0cfa6be2e985d8fc04bdd51f2c95ea7412348e5b40b8017ea70",
+    "size": 184899692
   },
-  "sig": "R5uPYJLwdeP0ibjUOIHIsgRnKxcA-XZsDjfTuDNXMK_mo5y_WFS2H0l9oPIPideNrpmKW63GiaRF7o07iMIQAA"
+  "sig": "8jU36fIYyfN7lKPt4qFU5sC1Wlwo43L232dl63RSZlTL9JmPupezhCtYKV-jnotDC8FLS65K_pCEzKV_pW9MBw"
 }
