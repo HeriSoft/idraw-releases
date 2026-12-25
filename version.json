@@ -1,22 +1,27 @@
 {
-  "version": "0.28.0",
-  "date": "2026-12-25",
+  "version": "0.30.0",
+  "date": "2026-12-26",
   "notes": [
-    "Quản lý trang (menu Trang, Shift+P): danh sách trang đôi đặt cạnh vùng vẽ hoặc phủ cả vùng vẽ. Chọn nhiều trang để kéo đổi chỗ, nhân bản, xoá, xuất ảnh; hoàn tác được việc đổi chỗ và xoá trang.",
-    "Chỉnh khung truyện bằng công cụ Đối tượng (O): kéo góc, kéo cạnh và khung bên cạnh đi theo; tam giác vàng để nới cạnh; gộp khung, chia đều, đều khe, 12 mẫu chia khung.",
-    "Hiệu ứng nhanh (Bộ lọc > Hiệu ứng nhanh, Ctrl+Shift+F): 20 hiệu ứng và 16 tông màu, chọn bằng ảnh nhỏ của chính bức tranh.",
-    "Trợ giúp đánh bóng (Bộ lọc > Trợ giúp đánh bóng): kéo nguồn sáng, app gợi ý bóng và vệt sáng trên layer riêng để sửa tiếp.",
-    "Figure 3D có thêm mẫu Anime nữ và Anime nam. Giơ tay thì vai nâng theo, nách có lõm, đường kẻ hướng dẫn ôm sát thân."
+    "**Tinh chỉnh chữ**: giãn chữ, giãn dòng, tự cân khoảng cách chữ, chỉnh khoảng cách từng cặp chữ. Phông nào có sẵn chữ ghép, phân số, chữ hoa nhỏ, bộ dáng chữ… thì nút bật tắt tự hiện ra.",
+    "**Kiểu chữ lưu sẵn**: lưu phông, cỡ, màu, giãn chữ thành một kiểu có tên. Sửa kiểu một lần, mọi chữ đang dùng kiểu đó trên mọi trang đổi theo. Tiêu đề lớn và tiêu đề nhỏ trong khung chữ có kiểu riêng.",
+    "**Chữ chạy vòng quanh hình** (bảng Layer): chữ trong khung chữ tự né layer hình, theo đường bao hoặc theo khung chữ nhật, ở cả hai bên hoặc bên rộng hơn. Dời hình thì chữ tự chảy lại.",
+    "Chọn chữ bằng công cụ Đối tượng (O) là chỉnh được phông, cỡ, màu ngay, và hoàn tác được.",
+    "**Màu dùng chung** (bảng Màu): lưu màu có tên, sửa một lần thì hình vector, chữ và khung dùng đúng màu đó đổi theo ở mọi trang.",
+    "**Artboard** (Shift+O): đặt nhiều vùng xuất trên một trang, ví dụ ảnh bìa, ảnh vuông, banner. Xuất mỗi vùng thành một tệp PNG, JPG, hoặc một trang PDF.",
+    "**Mã QR và mã vạch** (Hình › Mã QR, mã vạch): QR, EAN-13 (dùng cho cả ISBN), Code 128. Mã là hình vector, phóng to không vỡ.",
+    "**PDF có chữ thật**: chữ in sắc nét, chọn, sao chép và tìm được. Chữ bị hình đè lên, có hiệu ứng, hoặc phông không nhúng được thì vẫn là hình ảnh và app báo số lượng.",
+    "**PDF màu CMYK** cho giấy tráng phủ, giấy không tráng và chuẩn Mỹ, có hình so sánh màu trên màn hình với màu khi in.",
+    "**Kiểm lỗi trước khi in** (Trang › Kiểm lỗi trước khi in): báo chữ sát mép cắt, chữ quá nhỏ, nét quá mảnh, ảnh mờ, thiếu phông, màu quá rực, trang trống, rồi đưa bạn tới đúng chỗ."
   ],
   "setup": {
-    "url": "https://github.com/HeriSoft/idraw-releases/releases/download/v0.28.0/iDraw-Setup-0.28.0.exe",
-    "sha256": "17b19f7e8106eb2b93376c808c33034aae81ac3bcf5d42408d61f722c4d4f9ce",
-    "size": 196934031
+    "url": "https://github.com/HeriSoft/idraw-releases/releases/download/v0.30.0/iDraw-Setup-0.30.0.exe",
+    "sha256": "214151369e764f75ceb6e8f8a07db8b2ba73630f5a77d5bbec86ce87c2ba755b",
+    "size": 200294212
   },
   "portable": {
-    "url": "https://github.com/HeriSoft/idraw-releases/releases/download/v0.28.0/iDraw-0.28.0-portable.exe",
-    "sha256": "74fb01fb6b06b0cfa6be2e985d8fc04bdd51f2c95ea7412348e5b40b8017ea70",
-    "size": 184899692
+    "url": "https://github.com/HeriSoft/idraw-releases/releases/download/v0.30.0/iDraw-0.30.0-portable.exe",
+    "sha256": "c9e258d1fe86f04a158282cb294982229cb6717c179d23eba3cfcc73bf8eaf50",
+    "size": 188223375
   },
-  "sig": "8jU36fIYyfN7lKPt4qFU5sC1Wlwo43L232dl63RSZlTL9JmPupezhCtYKV-jnotDC8FLS65K_pCEzKV_pW9MBw"
+  "sig": "JgrrSfXONJOPTRQjSe90HZsN8H4oO5Oa7q324Ym5boZl8NT02RGiFY_HgmqNv-E2yv_HsDBkL3Bm64TezirIDg"
 }
