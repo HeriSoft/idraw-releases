@@ -1,19 +1,21 @@
 {
-  "version": "0.31.1",
-  "date": "2026-12-29",
+  "version": "0.32.0",
+  "date": "2026-12-30",
   "notes": [
-    "Ảnh PNG nền trong suốt không còn viền đen quanh hình khi mở bằng Windows Photos và các trình xem ảnh khác.",
-    "**AI vẽ theo dáng 3D**, nền trong suốt: áo trắng và tóc không còn bị khuyết hay răng cưa ở mép. AI vẽ trên nền màu phẳng, iDraw tự tách nền."
+    "**Figure 3D: hai mẫu mới Nam và Nữ**, dựng lại toàn bộ trong Blender kiểu ma-nơ-canh khớp cầu, có xương đòn, khối vai, ngực, bụng, mông rõ ràng. Hai mẫu này thay cho các mẫu trẻ em, thiếu niên, người lớn, anime cũ. Dáng bạn đã lưu vẫn mở được.",
+    "Thêm 5 dáng có sẵn cho Figure 3D: Dựa tường, Đứng lệch hông, Vươn vai, Ngoái nhìn, Dang chân.",
+    "**Thư viện dáng có sẵn** (Layer › Thư viện dáng có sẵn): 471 ảnh dáng một người và hai người, chia nhóm (đứng, hành động, ngồi, quỳ, nằm, bán thân…), bấm là đặt vào layer mới, không cần chỉnh 3D. Có lật ngang, độ mờ, nền trong suốt, và nút AI vẽ theo dáng này.",
+    "**AI vẽ theo dáng: mặt quay đúng hướng của dáng mẫu.** iDraw gửi kèm góc quay, ngước hay cúi, độ nghiêng của đầu và một hình chỉ trục mặt, dặn AI vẽ lại mặt trong ảnh nhân vật theo hướng đó. Áp dụng cho Figure 3D và mọi ảnh trong Thư viện dáng."
   ],
   "setup": {
-    "url": "https://github.com/HeriSoft/idraw-releases/releases/download/v0.31.1/iDraw-Setup-0.31.1.exe",
-    "sha256": "b4a9540c0e2053bc767c81d5a943331d244d480b5ba925598fdecb22d1100156",
-    "size": 200304526
+    "url": "https://github.com/HeriSoft/idraw-releases/releases/download/v0.32.0/iDraw-Setup-0.32.0.exe",
+    "sha256": "e90832de4148138f0c6d3fd7a871316ad18963433bded6124de26a81cca6b29e",
+    "size": 224809093
   },
   "portable": {
-    "url": "https://github.com/HeriSoft/idraw-releases/releases/download/v0.31.1/iDraw-0.31.1-portable.exe",
-    "sha256": "fd84c1a89bce4eb786730b9866a3d7abf70e832ce40a56f76b04fe9db513db33",
-    "size": 188219646
+    "url": "https://github.com/HeriSoft/idraw-releases/releases/download/v0.32.0/iDraw-0.32.0-portable.exe",
+    "sha256": "0d5193defbe52c84bb89b527f31f0540dd87873063c8d96cf3c4674815824a63",
+    "size": 212929709
   },
-  "sig": "NMz_PywcEHJPoOL4MOO7uVCIOVM-zwLZT1gJaaIYyycld9B7w0Hi11dhC22ZXhdPLUWgJDYdwxqwDB2zwTI8Bw"
+  "sig": "HISRV6zfjLHoc6nWCKyR_EdgErBo5S6lNFNC9W4aqwNJjKLHXxRacyJhEQXwYDnSgFYrNI0MWuPRpgWFZWLEDQ"
 }
