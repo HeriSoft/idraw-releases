@@ -1,21 +1,19 @@
 {
-  "version": "0.32.0",
+  "version": "0.32.1",
   "date": "2026-12-30",
   "notes": [
-    "**Figure 3D: hai mẫu mới Nam và Nữ**, dựng lại toàn bộ trong Blender kiểu ma-nơ-canh khớp cầu, có xương đòn, khối vai, ngực, bụng, mông rõ ràng. Hai mẫu này thay cho các mẫu trẻ em, thiếu niên, người lớn, anime cũ. Dáng bạn đã lưu vẫn mở được.",
-    "Thêm 5 dáng có sẵn cho Figure 3D: Dựa tường, Đứng lệch hông, Vươn vai, Ngoái nhìn, Dang chân.",
-    "**Thư viện dáng có sẵn** (Layer › Thư viện dáng có sẵn): 471 ảnh dáng một người và hai người, chia nhóm (đứng, hành động, ngồi, quỳ, nằm, bán thân…), bấm là đặt vào layer mới, không cần chỉnh 3D. Có lật ngang, độ mờ, nền trong suốt, và nút AI vẽ theo dáng này.",
-    "**AI vẽ theo dáng: mặt quay đúng hướng của dáng mẫu.** iDraw gửi kèm góc quay, ngước hay cúi, độ nghiêng của đầu và một hình chỉ trục mặt, dặn AI vẽ lại mặt trong ảnh nhân vật theo hướng đó. Áp dụng cho Figure 3D và mọi ảnh trong Thư viện dáng."
+    "**Đổ màu** chỉ xét layer đang chọn, nên hình ở layer trên hay dưới không còn bị chừa lại trong màu tô.",
+    "Muốn tô màu dưới nét vẽ nằm ở layer khác, chọn \"Dừng theo nét của: Tất cả layer\" trong tuỳ chọn Đổ màu."
   ],
   "setup": {
-    "url": "https://github.com/HeriSoft/idraw-releases/releases/download/v0.32.0/iDraw-Setup-0.32.0.exe",
-    "sha256": "e90832de4148138f0c6d3fd7a871316ad18963433bded6124de26a81cca6b29e",
-    "size": 224809093
+    "url": "https://github.com/HeriSoft/idraw-releases/releases/download/v0.32.1/iDraw-Setup-0.32.1.exe",
+    "sha256": "8f1117f9af5705e76f884032fbc96075d2fbdeb274d8e7147abd0c4f0f03a156",
+    "size": 224809113
   },
   "portable": {
-    "url": "https://github.com/HeriSoft/idraw-releases/releases/download/v0.32.0/iDraw-0.32.0-portable.exe",
-    "sha256": "0d5193defbe52c84bb89b527f31f0540dd87873063c8d96cf3c4674815824a63",
-    "size": 212929709
+    "url": "https://github.com/HeriSoft/idraw-releases/releases/download/v0.32.1/iDraw-0.32.1-portable.exe",
+    "sha256": "cbda2e52ba540aecc4dd5b31f0b9e3b2c51a6cd95d3178bd71741ae840b59ce5",
+    "size": 212932159
   },
-  "sig": "HISRV6zfjLHoc6nWCKyR_EdgErBo5S6lNFNC9W4aqwNJjKLHXxRacyJhEQXwYDnSgFYrNI0MWuPRpgWFZWLEDQ"
+  "sig": "haBJTNLeZK3cnoY-l_5QZIyN1paTnyylGLtJi8rrk2IJ6AWItztaS2x2tzX39SBL2lIl54pHA_s9uriMx3g-AA"
 }
