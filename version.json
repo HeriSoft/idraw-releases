@@ -1,20 +1,19 @@
 {
-  "version": "0.31.0",
+  "version": "0.31.1",
   "date": "2026-12-29",
   "notes": [
-    "**AI vẽ theo dáng 3D** (Figure 3D › AI vẽ theo dáng này): tạo dáng cho hình 3D, đưa 1 đến 4 ảnh của một người hoặc nhân vật, AI tạo hình người đó theo dáng và góc máy đang xem. Ảnh chụp thật ra ảnh như chụp, tranh ra tranh, hoặc đổi sang anime, manga, màu nước… Cần API key OpenAI hoặc Google.",
-    "Phủ nét dáng 3D lên kết quả để so, và nhờ AI sửa lại dáng của bản đang chọn khi bị lệch. Với ảnh người thật, bạn cần được người trong ảnh đồng ý.",
-    "Sửa lỗi từ bản 0.29.0 trong Figure 3D: bấm dáng có sẵn thì chân không chạm đất và không hoàn tác được; nút chuyển động Đi, Chạy, Nhảy không tạo được dáng khoá."
+    "Ảnh PNG nền trong suốt không còn viền đen quanh hình khi mở bằng Windows Photos và các trình xem ảnh khác.",
+    "**AI vẽ theo dáng 3D**, nền trong suốt: áo trắng và tóc không còn bị khuyết hay răng cưa ở mép. AI vẽ trên nền màu phẳng, iDraw tự tách nền."
   ],
   "setup": {
-    "url": "https://github.com/HeriSoft/idraw-releases/releases/download/v0.31.0/iDraw-Setup-0.31.0.exe",
-    "sha256": "e613eec781d76ef6591979ed6a9753aa0f4a839c30b22088b61f66479853200f",
-    "size": 200304689
+    "url": "https://github.com/HeriSoft/idraw-releases/releases/download/v0.31.1/iDraw-Setup-0.31.1.exe",
+    "sha256": "b4a9540c0e2053bc767c81d5a943331d244d480b5ba925598fdecb22d1100156",
+    "size": 200304526
   },
   "portable": {
-    "url": "https://github.com/HeriSoft/idraw-releases/releases/download/v0.31.0/iDraw-0.31.0-portable.exe",
-    "sha256": "d791fd8bade4115a83826c9d76da76be7f9ac53f0c9c0b38c778d3fa23d15d98",
-    "size": 188211598
+    "url": "https://github.com/HeriSoft/idraw-releases/releases/download/v0.31.1/iDraw-0.31.1-portable.exe",
+    "sha256": "fd84c1a89bce4eb786730b9866a3d7abf70e832ce40a56f76b04fe9db513db33",
+    "size": 188219646
   },
-  "sig": "tageH8ki9VkJN0Kq6vCkT64izjNXEkBuKoXGf0yP9ML1IfiSEXvsVXHuGVHnGag05phCRE48vqLWEABQkSmDAA"
+  "sig": "NMz_PywcEHJPoOL4MOO7uVCIOVM-zwLZT1gJaaIYyycld9B7w0Hi11dhC22ZXhdPLUWgJDYdwxqwDB2zwTI8Bw"
 }
